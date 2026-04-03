@@ -1,0 +1,12 @@
+{
+  "name": "qbo-oauth-callback",
+  "version": "1.0.0",
+  "description": "QuickBooks OAuth2 callback handler for token exchange",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
